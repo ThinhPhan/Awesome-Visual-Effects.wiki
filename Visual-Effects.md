@@ -36,13 +36,18 @@
 
 * [Capturing and visualizing point clouds retrieved from multiple RGB-D cameras](https://github.com/izumin5210/CiPointCloudViewer)
 
-## Common Tools
+## Creative Code Frameworks
 
-- Processing.js
+- [Processing.js]() - `Java`
 
-- p5.js
+- [p5.js]() - `Javascript`, `Web`
 
-- [Cinder - is a community-developed, free and opensource library for professional-quality creative coding in C++](http://libcinder.org)
+- [Cinder - is a community-developed, free and opensource library for professional-quality creative coding in C++](http://libcinder.org) - `C`, `better performance`, `for professional use`
+    * [BanTheRewind](https://github.com/BanTheRewind) - Active developer of Cinder
+
+- [openFrameworks](http://openframeworks.cc/) - `C++`, `novice`, `begginer`
+
+
 
 ## References/Credits
 
