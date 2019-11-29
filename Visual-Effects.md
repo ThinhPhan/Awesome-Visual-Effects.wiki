@@ -31,6 +31,8 @@
 * [Field.io - An UK Interactive Agency make Art+Technology for many famous brands](https://www.field.io/project/hi-res-realtime-artworks/)
 * [Ban The Rewind](http://bantherewind.com/projects)
 * [ThomasLengeling](https://github.com/ThomasLengeling)
+* [Cymatic Ferrofluid from Cinder Co-Author](http://roberthodgin.com/cymatic-ferrofluid/)
+![Cymatic Ferrofluid](http://www.flickr.com/photos/flight404/sets/72157622841199621/)
 
 ### Particles
 
