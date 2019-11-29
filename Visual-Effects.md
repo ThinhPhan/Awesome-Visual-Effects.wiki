@@ -26,6 +26,9 @@
 
 - [JunguGuo - interactive media designer & developer - teamLab's member](https://github.com/JunguGuo) -> check his work [here](https://www.junguguo.com/) (`projection mapping`, `AR`, `interactive`, ...)
 
+## Inspiration
+
+* [Cinder Gallery](https://libcinder.org/gallery)
 
 ### Particles
 
