@@ -29,6 +29,8 @@
 
 * [Cinder Gallery](https://libcinder.org/gallery)
 * [Field.io - An UK Interactive Agency make Art+Technology for many famous brands](https://www.field.io/project/hi-res-realtime-artworks/)
+* [Ban The Rewind](http://bantherewind.com/projects)
+* [ThomasLengeling](https://github.com/ThomasLengeling)
 
 ### Particles
 
@@ -44,6 +46,7 @@
 
 - [Cinder - is a community-developed, free and opensource library for professional-quality creative coding in C++](http://libcinder.org) - `C`, `better performance`, `for professional use`
     * [BanTheRewind](https://github.com/BanTheRewind) - Active developer of Cinder
+    * [paulhoux/Cinder-Samples](https://github.com/paulhoux/Cinder-Samples)
 
 - [openFrameworks](http://openframeworks.cc/) - `C++`, `novice`, `begginer`
 
