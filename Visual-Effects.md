@@ -2,8 +2,7 @@
 
 ## Game
 
-- [MarbleMarcher - Fractal physics engine and fully procedural rendering](https://github.com/TrevorSayre/MarbleMarcher)
-
+* [MarbleMarcher - Fractal physics engine and fully procedural rendering](https://github.com/TrevorSayre/MarbleMarcher)
 * [Paper.js metaball example](http://paperjs.org/examples/meta-balls/) Example of metaball path algorithms
 * [Example of metaball with double canvas rendering](https://github.com/paulojreis/canvas-meatballs)  
 * [Performance toughts on metaball calulation](http://stackoverflow.com/questions/17177748/increasing-real-time-performance-on-canvas-effects)
@@ -29,6 +28,7 @@
 ## Inspiration
 
 * [Cinder Gallery](https://libcinder.org/gallery)
+* [Field.io - An UK Interactive Agency make Art+Technology for many famous brands](https://www.field.io/project/hi-res-realtime-artworks/)
 
 ### Particles
 
